@@ -13,9 +13,9 @@
 
 Haz clic en la imagen o en el enlace inferior para ingresar al laboratorio web oficial:
 
-[![DCemulator Banner](assets/DCemulatorr.png)](https://dcg0.github.io/DC-laboratory/)
+[![DCemulator Banner](assets/DCemulatorr.png)](https://dcg0.github.io/El-laboratorio/)
 
-👉 **[Acceder a DC-Laboratory (dcg0.github.io)] 🔗https://gooey.ai/2/keyRb
+👉 [Acceder a DC-Laboratory (dcg0.github.io)](https://dcg0.github.io/El-laboratorio/)
 
 ---
 
