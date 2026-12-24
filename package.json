@@ -78,7 +78,7 @@
     "add": "^2.0.6",
     "autoprefixer": "^10.4.20",
     "esbuild": "^0.28.1",
-    "pnpm": "^10.15.1",
+    "pnpm": "^10.34.5",
     "postcss": "^8.5.23",
     "prettier": "^3.9.10",
     "tailwindcss": "^4.1.14",
