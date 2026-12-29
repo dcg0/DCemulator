@@ -23,3 +23,4 @@ Haz clic en la imagen o en el enlace inferior para ingresar al laboratorio web o
 * **Motor Base:** personalizado bajo la.              marca **DCemulator**.
 * **Módulo de Go:** `github.com/dcg0/DCemulator/engine`.
 * **Sincronización:**
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
